@@ -72,6 +72,13 @@ and `/bin/adbd`. A ConfigFS/FunctionFS gadget reached the bound state, but the
 Mac did not enumerate the expected ADB device. We have not confirmed data-pin
 routing to the populated connector or a working USB debugging connection.
 
+## Android Auto projection scaling
+
+Separate owner-contributed research into scaling the projected Android Auto surface
+(making Waze legible) via the head unit's advertised `VideoConfiguration` — including
+the previously-unused `viewing_distance` field — is in
+[android-auto-projection-scaling.md](android-auto-projection-scaling.md).
+
 ## References
 
 - [FlyThings: launch from microSD](https://developer.flythings.cn/zh-hans/start_from_sdcard.html)
